@@ -1,0 +1,13 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+keypair.tf
+testkey.pub
+testkey
+dovekey.pub
+dovekey
+INSTID.tf
+SecGrp.tf
+provider.tf
+vars.tf
+.terraform.lock.hcl
