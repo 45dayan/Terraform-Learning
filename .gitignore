@@ -1,6 +1,9 @@
 .terraform/
 *.tfstate
 *.tfstate.*
-terraform.tfstate
-crash.log
-*.tfvars
+keypair.tf
+testkey.pub
+testkey
+dovekey.pub
+dovekey
+INSTID.tf
